@@ -1,0 +1,8 @@
+﻿{
+  "name": "lighthouse",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

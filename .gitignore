@@ -1,0 +1,10 @@
+﻿node_modules/
+.DS_Store
+.vscode/
+.idea/
+*.html
+*.report.json
+*.log
+lighthouse-staging-*/
+Npm_lh_report/
+Npm_lh_report_testlink/
